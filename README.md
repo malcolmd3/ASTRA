@@ -6,14 +6,13 @@ Version 1: native SwiftUI, iOS 17+, one person, installed through TestFlight. Ev
 
 ## Build it
 
-You need a Mac with Xcode 16 or later and [XcodeGen](https://github.com/yonaskolb/XcodeGen).
+You need a Mac with Xcode 16 or later. The Xcode project is committed, so just open it:
 
 ```bash
-brew install xcodegen
-cd astral
-xcodegen generate        # writes Astral.xcodeproj from project.yml
 open Astral.xcodeproj
 ```
+
+The project uses folder-synced groups: any file added under `Astral/` joins the app target automatically. (`project.yml` is kept for anyone who prefers XcodeGen, but it is no longer needed.)
 
 In Xcode:
 

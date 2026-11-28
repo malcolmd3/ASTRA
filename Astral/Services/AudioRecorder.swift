@@ -30,7 +30,7 @@ final class AudioRecorder: NSObject, AVAudioRecorderDelegate {
         guard await Self.requestPermission() else { throw RecorderError.permissionDenied }
 
         let session = AVAudioSession.sharedInstance()
-        try session.setCategory(.playAndRecord, mode: .spokenAudio, options: [.defaultToSpeaker, .allowBluetooth])
+        try session.setCategory(.playAndRecord, mode: .spokenAudio, options: [.defaultToSpeaker, .allowBluetoothHFP])
         try session.setActive(true)
 
         let name = AudioFiles.newFileName()
