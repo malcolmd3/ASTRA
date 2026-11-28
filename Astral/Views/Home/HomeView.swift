@@ -188,7 +188,7 @@ struct MoodSparks: View {
                 ForEach(days, id: \.self) { day in
                     let isToday = day == DayMath.today()
                     VStack(spacing: 6) {
-                        mark(moods[day], isToday: isToday, minSize: 10, maxSize: 30, hasEntry: hasEntry(day))
+                        mark(moods[day], isToday: isToday, minSize: 11, maxSize: 30, hasEntry: hasEntry(day))
                             .frame(height: 30)
                         Text(DayMath.weekdayInitial(day))
                             .font(.system(size: 11, weight: isToday ? .semibold : .regular))

@@ -32,17 +32,26 @@ struct Spark: View {
 }
 
 /// Lowercase italic "astral" with the red spark at the top right of the final letter.
+/// Design tokens: header 26 pt with a 9 pt spark, cover 84 pt with a 24 pt spark.
 struct Wordmark: View {
     @Environment(\.palette) private var palette
     var size: CGFloat = 26
     var color: Color? = nil
+
+    private var sparkSize: CGFloat {
+        switch size {
+        case 26: 9
+        case 84: 24
+        default: size * (size < 50 ? 0.35 : 0.29)
+        }
+    }
 
     var body: some View {
         HStack(alignment: .top, spacing: size * 0.06) {
             Text("astral")
                 .font(.custom(Typeface.serifItalic, fixedSize: size))
                 .foregroundStyle(color ?? palette.ink)
-            Spark(size: size * 0.32, color: palette.accent)
+            Spark(size: sparkSize, color: palette.accent)
                 .padding(.top, size * 0.08)
         }
         .accessibilityElement(children: .ignore)

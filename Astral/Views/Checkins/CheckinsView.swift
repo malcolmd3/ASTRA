@@ -121,6 +121,7 @@ struct SlotSection: View {
             header
             Text(slot.prompt)
                 .font(.prompt)
+                .lineSpacing(5) // 24 pt on 29 pt lines
                 .foregroundStyle(palette.ink)
                 .fixedSize(horizontal: false, vertical: true)
             HStack(alignment: .bottom, spacing: 16) {

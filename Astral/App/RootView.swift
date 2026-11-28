@@ -122,7 +122,7 @@ struct TabBar: View {
                             TagText(title, color: active ? palette.ink : palette.secondary,
                                     weight: active ? .semibold : .regular)
                         }
-                        .frame(maxWidth: .infinity, minHeight: 56)
+                        .frame(maxWidth: .infinity, minHeight: 63) // 64 pt bar including the rule
                         .contentShape(Rectangle())
                     }
                     .buttonStyle(.plain)

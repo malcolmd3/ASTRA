@@ -66,3 +66,7 @@ Real loops should be seamless, 2–5 minutes long, stereo AAC at 256 kbps.
 ## Privacy
 
 Entries stay on the phone. Each recording is sent to OpenAI to transcribe, and each transcript to Anthropic to write the page and the period summaries.
+
+## Design package
+
+`design/` holds the approved design package: `tokens/tokens.json` (source of truth for colours, type, spacing and sizes), logo SVGs, the app icon and its two alternates, and the reference markup of the four screens. `design/swift-starter/` is the package's starter Swift. It is kept for reference only and is not part of the build: the app's own `Astral/Design/` implements the same tokens.
